@@ -1,0 +1,101 @@
+customer_id,signup_date,city,acquisition_channel,device
+CU700001,2026-01-01,Bengaluru,Organic,Android
+CU700002,2026-01-01,Pune,Instagram Ads,Android
+CU700003,2026-01-01,Hyderabad,Referral,Android
+CU700004,2026-01-01,Pune,Google Ads,iOS
+CU700005,2026-01-01,Bengaluru,Google Ads,Android
+CU700006,2026-01-01,Pune,Instagram Ads,Android
+CU700007,2026-01-01,Pune,Instagram Ads,Android
+CU700008,2026-01-01,Hyderabad,Organic,iOS
+CU700009,2026-01-01,Hyderabad,Organic,Android
+CU700010,2026-01-01,Bangalore,Organic,Android
+CU700011,2026-01-01,Hyderabad,Google Ads,Android
+CU700012,2026-01-01,Bengaluru,Instagram Ads,Android
+CU700013,2026-01-01,Bengaluru,Organic,Android
+CU700014,2026-01-01,Bengaluru,Referral,Android
+CU700015,2026-01-01,Pune,Organic,Android
+CU700016,2026-01-01,Hyderabad,Referral,Android
+CU700017,2026-01-01,Gurgaon,Instagram Ads,Android
+CU700018,2026-01-01,Bengaluru,Referral,iOS
+CU700019,2026-01-01,Bengaluru,Instagram Ads,Android
+CU700020,2026-01-01,Hyderabad,Referral,iOS
+CU700021,2026-01-01,Bengaluru,Organic,Android
+CU700022,2026-01-01,Pune,Google Ads,Android
+CU700023,2026-01-01,Pune,Referral,Android
+CU700024,2026-01-01,Pune,Google Ads,Android
+CU700025,2026-01-01,Pune,Organic,iOS
+CU700026,2026-01-01,Hyderabad,Organic,Android
+CU700027,2026-01-01,Bengaluru,Google Ads,iOS
+CU700028,2026-01-01,Gurgaon,Organic,iOS
+CU700029,2026-01-01,Hyderabad,Instagram Ads,Android
+CU700030,2026-01-01,Hyderabad,Organic,iOS
+CU700031,2026-01-01,Pune,Organic,Android
+CU700032,2026-01-01,Bengaluru,Organic,iOS
+CU700033,2026-01-01,Gurugram,Organic,Android
+CU700034,2026-01-01,Bengaluru,Organic,Android
+CU700035,2026-01-01,Hyderabad,Google Ads,iOS
+CU700036,2026-01-01,Bengaluru,Referral,iOS
+CU700037,2026-01-01,Gurugram,Instagram Ads,Android
+CU700038,2026-01-01,Bengaluru,Instagram Ads,Android
+CU700039,2026-01-01,Bangalore,Organic,Android
+CU700040,2026-01-01,Bangalore,Instagram Ads,Android
+CU700041,2026-01-01,Pune,Referral,Android
+CU700042,2026-01-01,Gurugram,Referral,iOS
+CU700043,2026-01-01,Pune,Organic,Android
+CU700044,2026-01-01,Bengaluru,Organic,iOS
+CU700045,2026-01-01,Pune,Organic,Android
+CU700046,2026-01-01,Gurugram,Referral,iOS
+CU700047,2026-01-01,Bengaluru,Organic,Android
+CU700048,2026-01-01,Gurugram,Referral,Android
+CU700049,2026-01-01,Pune,Instagram Ads,Android
+CU700050,2026-01-01,Pune,Organic,iOS
+CU700051,2026-01-01,Bengaluru,Instagram Ads,iOS
+CU700052,2026-01-01,Pune,Organic,Android
+CU700053,2026-01-01,Hyderabad,Organic,Android
+CU700054,2026-01-01,Bengaluru,Organic,Android
+CU700055,2026-01-01,Bengaluru,Instagram Ads,iOS
+CU700056,2026-01-01,Hyderabad,Instagram Ads,Android
+CU700057,2026-01-01,Bengaluru,Instagram Ads,Android
+CU700058,2026-01-01,Bengaluru,Organic,Android
+CU700059,2026-01-01,Pune,Google Ads,Android
+CU700060,2026-01-01,Gurugram,Google Ads,iOS
+CU700061,2026-01-01,Pune,Instagram Ads,Android
+CU700062,2026-01-01,Hyderabad,Google Ads,Android
+CU700063,2026-01-01,Bengaluru,Organic,Android
+CU700064,2026-01-01,Pune,Instagram Ads,iOS
+CU700065,2026-01-01,Hyderabad,Google Ads,Android
+CU700066,2026-01-02,Gurugram,Instagram Ads,Android
+CU700067,2026-01-02,Pune,Referral,Android
+CU700068,2026-01-02,Pune,Google Ads,Android
+CU700069,2026-01-02,Hyderabad,Instagram Ads,Android
+CU700070,2026-01-02,Hyderabad,Google Ads,Android
+CU700071,2026-01-02,Pune,Organic,Android
+CU700072,2026-01-02,Gurugram,Instagram Ads,Android
+CU700073,2026-01-02,Bengaluru,Google Ads,Android
+CU700074,2026-01-02,Bengaluru,Google Ads,Android
+CU700075,2026-01-02,Bengaluru,Google Ads,Android
+CU700076,2026-01-02,Hyderabad,Organic,iOS
+CU700077,2026-01-02,Hyderabad,Organic,iOS
+CU700078,2026-01-02,Pune,Organic,Android
+CU700079,2026-01-02,Gurugram,Referral,Android
+CU700080,2026-01-02,Bengaluru,Organic,Android
+CU700081,2026-01-02,Bengaluru,Organic,iOS
+CU700082,2026-01-02,Hyderabad,Instagram Ads,Android
+CU700083,2026-01-02,Hyderabad,Google Ads,Android
+CU700084,2026-01-02,Bengaluru,Google Ads,Android
+CU700085,2026-01-02,Pune,Referral,Android
+CU700086,2026-01-02,Bengaluru,Organic,Android
+CU700087,2026-01-02,Gurugram,Organic,Android
+CU700088,2026-01-02,Pune,Google Ads,Android
+CU700089,2026-01-02,Hyderabad,Instagram Ads,Android
+CU700090,2026-01-02,Pune,Referral,iOS
+CU700091,2026-01-02,Pune,Instagram Ads,iOS
+CU700092,2026-01-02,Bengaluru,Instagram Ads,iOS
+CU700093,2026-01-02,Pune,Organic,Android
+CU700094,2026-01-02,Bengaluru,Referral,Android
+CU700095,2026-01-02,Hyderabad,Google Ads,iOS
+CU700096,2026-01-02,Pune,Organic,Android
+CU700097,2026-01-02,Bengaluru,Organic,Android
+CU700098,2026-01-02,Pune,Instagram Ads,Android
+CU700099,2026-01-02,Hyderabad,Google Ads,iOS
+CU700100,2026-01-02,Gurugram,Organic,Android

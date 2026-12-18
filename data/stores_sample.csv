@@ -1,0 +1,17 @@
+store_id,store_name,city,opened_on,area_sq_ft
+DS01,"Koramangala, Bengaluru",Bengaluru,2024-05-01,3900
+DS02,"HSR Layout, Bengaluru",Bengaluru,2024-07-15,3500
+DS03,"Indiranagar, Bengaluru",Bengaluru,2024-08-25,3800
+DS04,"Whitefield, Bengaluru",Bengaluru,2024-07-31,4400
+DS05,"Jayanagar, Bengaluru",Bengaluru,2024-06-10,3200
+DS06,"Madhapur, Hyderabad",Hyderabad,2025-09-16,2800
+DS07,"Gachibowli, Hyderabad",Hyderabad,2025-01-30,3300
+DS08,"Kondapur, Hyderabad",Hyderabad,2025-05-08,3000
+DS09,"Banjara Hills, Hyderabad",Hyderabad,2024-12-07,4300
+DS10,"Baner, Pune",Pune,2024-05-07,3500
+DS11,"Kharadi, Pune",Pune,2024-12-09,3800
+DS12,"Kothrud, Pune",Pune,2025-02-27,2800
+DS13,"Viman Nagar, Pune",Pune,2024-10-09,3200
+DS14,"DLF Phase 3, Gurugram",Gurugram,2024-10-01,2900
+DS15,"Sohna Road, Gurugram",Gurugram,2024-10-08,3400
+DS16,"Golf Course Road, Gurugram",Gurugram,2024-12-05,3900

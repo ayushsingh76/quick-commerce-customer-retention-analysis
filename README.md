@@ -6,7 +6,7 @@ New customers of a 15-minute grocery app stopped coming back after May. Build co
 
 > A live industry project on [JobPrax](https://www.jobprax.com). The client, Kiranakart Quick Commerce Pvt Ltd, and its data are simulated.
 
-> **Status: in progress.** 1 of 50 tasks solved as of 19 Dec 2026. The final report will be added when the project is complete.
+> **Status: in progress.** 13 of 50 tasks solved as of 20 Dec 2026. The final report will be added when the project is complete.
 
 ## Business problem
 
@@ -23,12 +23,24 @@ Management does not know how far the repeat rate of new customers has fallen, wh
 ## Work so far
 
 - ✅ [Task 1: Size of the orders extract](sql/task-01-size-of-the-orders-extract.sql)
-- ⏳ [Task 2: Customers](sql/task-02-customers.sql)
+- ✅ [Task 2: Customers](sql/task-02-customers.sql)
+- ✅ [Task 3: Dark stores](sql/task-03-dark-stores.sql)
+- ✅ [Task 4: Cities served](sql/task-04-cities-served.sql)
+- ✅ [Task 5: Unique order ids](sql/task-05-unique-order-ids.sql)
+- ✅ [Task 6: Duplicate rows](sql/task-06-duplicate-rows.sql)
+- ✅ [Task 7: Staff test orders](sql/task-07-staff-test-orders.sql)
+- ✅ [Task 8: Spellings of status](sql/task-08-spellings-of-status.sql)
+- ✅ [Task 9: Valid orders by status](sql/task-09-valid-orders-by-status.sql)
+- ✅ [Task 10: Missing delivery times](sql/task-10-missing-delivery-times.sql)
+- ✅ [Task 11: Customers in Bengaluru](sql/task-11-customers-in-bengaluru.sql)
+- ✅ [Task 12: Customers by channel](sql/task-12-customers-by-channel.sql)
+- ✅ [Task 13: Delivered orders](sql/task-13-delivered-orders.sql)
+- ⏳ [Task 14: Total GMV](sql/task-14-total-gmv.sql)
 
 ## What I did
 
-- Solved 1 of 50 analysis tasks tied to the business requirements
-- Wrote 2 SQL queries, one per task, in [`sql/`](sql)
+- Solved 13 of 50 analysis tasks tied to the business requirements
+- Wrote 14 SQL queries, one per task, in [`sql/`](sql)
 - Explored and charted the data in Python, in [`notebook/analysis.ipynb`](notebook/analysis.ipynb)
 
 ## Skills

@@ -6,7 +6,7 @@ New customers of a 15-minute grocery app stopped coming back after May. Build co
 
 > A live industry project on [JobPrax](https://www.jobprax.com). The client, Kiranakart Quick Commerce Pvt Ltd, and its data are simulated.
 
-> **Status: in progress.** 13 of 50 tasks solved as of 20 Dec 2026. The final report will be added when the project is complete.
+> **Status: in progress.** 25 of 50 tasks solved as of 20 Dec 2026. The final report will be added when the project is complete.
 
 ## Business problem
 
@@ -35,12 +35,27 @@ Management does not know how far the repeat rate of new customers has fallen, wh
 - ✅ [Task 11: Customers in Bengaluru](sql/task-11-customers-in-bengaluru.sql)
 - ✅ [Task 12: Customers by channel](sql/task-12-customers-by-channel.sql)
 - ✅ [Task 13: Delivered orders](sql/task-13-delivered-orders.sql)
-- ⏳ [Task 14: Total GMV](sql/task-14-total-gmv.sql)
+- ✅ [Task 14: Total GMV](sql/task-14-total-gmv.sql)
+- ✅ [Task 15: Average order value](sql/task-15-average-order-value.sql)
+- ⏳ [Task 16: Delivered orders by city](sql/task-16-delivered-orders-by-city.sql)
+- ✅ [Task 17: Orders by month](sql/task-17-orders-by-month.sql)
+- ✅ [Task 18: Average delivery time](sql/task-18-average-delivery-time.sql)
+- ✅ [Task 19: Late deliveries](sql/task-19-late-deliveries.sql)
+- ✅ [Task 20: Why orders were cancelled](sql/task-20-why-orders-were-cancelled.sql)
+- ✅ [Task 21: Small carts](sql/task-21-small-carts.sql)
+- ✅ [Task 22: Small-cart fees collected](sql/task-22-small-cart-fees-collected.sql)
+- ✅ [Task 23: Top categories](sql/task-23-top-categories.sql)
+- ✅ [Task 24: Busiest hour](sql/task-24-busiest-hour.sql)
+- ✅ [Task 25: Total discounts](sql/task-25-total-discounts.sql)
+- ✅ [Task 26: Orders with a coupon](sql/task-26-orders-with-a-coupon.sql)
+- ⏳ [Task 27: Customers who received an order](sql/task-27-customers-who-received-an-order.sql)
+- ⏳ [Task 28: Date range](sql/task-28-date-range.sql)
+- ⏳ [Task 29: Items per order](sql/task-29-items-per-order.sql)
 
 ## What I did
 
-- Solved 13 of 50 analysis tasks tied to the business requirements
-- Wrote 14 SQL queries, one per task, in [`sql/`](sql)
+- Solved 25 of 50 analysis tasks tied to the business requirements
+- Wrote 29 SQL queries, one per task, in [`sql/`](sql)
 - Explored and charted the data in Python, in [`notebook/analysis.ipynb`](notebook/analysis.ipynb)
 
 ## Skills
